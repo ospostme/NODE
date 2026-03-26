@@ -1,0 +1,5 @@
+node_modules/
+dist/
+coverage/
+coverage-html/
+*.js.map
